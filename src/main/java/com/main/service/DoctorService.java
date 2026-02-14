@@ -5,7 +5,11 @@ import com.main.entities.Doctor;
 import com.main.mapper.DoctorMapper;
 import com.main.repository.DoctorRepository;
 import lombok.RequiredArgsConstructor;
+import org.springframework.data.jpa.repository.Query;
+import org.springframework.data.repository.query.Param;
 import org.springframework.stereotype.Service;
+
+import java.util.Optional;
 
 @Service
 @RequiredArgsConstructor
@@ -29,4 +33,5 @@ public class DoctorService {
 
         return mapper.toDTO(doctor);
     }
+
 }

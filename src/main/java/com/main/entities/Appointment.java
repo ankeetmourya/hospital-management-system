@@ -1,6 +1,7 @@
 package com.main.entities;
 
 import com.fasterxml.jackson.annotation.JsonFormat;
+import com.fasterxml.jackson.annotation.JsonIgnore;
 import jakarta.persistence.*;
 import lombok.Data;
 
@@ -21,5 +22,8 @@ public class Appointment {
     private Doctor doctor;
 
     @ManyToOne
+    @JoinColumn(name = "patient_id")
+    @JsonIgnore
     private Patient patient;
+
 }
